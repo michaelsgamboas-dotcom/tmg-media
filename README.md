@@ -1,2 +1,0 @@
-# tmg-media
-tmg-media
